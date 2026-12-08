@@ -58,6 +58,7 @@ nav.links a:hover, nav.links a[aria-current="page"] { color: var(--text); }
 .hero p.lead { font-size: 18px; color: var(--text2); margin: 0 0 28px; }
 .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero .note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.hero .code { margin: 16px 0 0; font-size: 14px; color: var(--text2); }
 .shot { border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(31, 27, 22, 0.10); overflow: hidden; background: var(--card); }
 
 section { padding: 56px 0; }
