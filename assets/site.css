@@ -109,6 +109,12 @@ section .sub { color: var(--text2); margin: 0 0 28px; }
 .code .copied { font-size: 13px; color: var(--accent); }
 .terms { font-size: 14px; color: var(--muted); margin: 0; }
 .row-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 15px; }
+.apps.more { grid-template-columns: repeat(3, 1fr); }
+.apps.more .app { grid-template-columns: 56px 1fr; gap: 16px; padding: 20px; }
+.apps.more .app img { width: 56px; height: 56px; border-radius: 12px; }
+.apps.more h3 { font-size: 17px; font-weight: 600; margin: 0 0 6px; }
+.apps.more p { color: var(--text2); font-size: 15px; }
+.apps.more .row-links { gap: 4px 14px; font-size: 14px; }
 
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
@@ -123,4 +129,5 @@ footer .grow { flex: 1; }
   .friends { grid-template-columns: repeat(3, 1fr); }
   .features, .split { grid-template-columns: 1fr; }
   .app { grid-template-columns: 1fr; }
+  .apps.more { grid-template-columns: 1fr; }
 }
