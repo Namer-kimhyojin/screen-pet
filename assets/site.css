@@ -123,6 +123,24 @@ section .sub { color: var(--text2); margin: 0 0 28px; }
 .apps.more p { color: var(--text2); font-size: 15px; }
 .apps.more .row-links { gap: 4px 14px; font-size: 14px; }
 
+/* making and sharing characters */
+.create-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+.create-cards .feature { display: flex; flex-direction: column; align-items: flex-start; }
+.create-cards .btn { margin-top: auto; }
+.create-cards .feature p { margin-bottom: 18px; }
+.actions-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 14px; }
+.doc pre.say { font: inherit; }
+.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 32px; }
+.pet { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.pet-pic { height: 180px; border-radius: 10px; background: var(--raised); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.pet-pic img { width: 100%; height: 100%; object-fit: contain; }
+.pet h3 { margin: 14px 0 0; }
+.pet p { margin: 6px 0 0; font-size: 15px; }
+.pet .by { margin: 0; font-size: 13px; color: var(--muted); }
+.pet-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: auto; padding-top: 16px; font-size: 14px; }
+.pet-links .btn { min-height: 40px; padding: 0 16px; }
+.board-state { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 20px; text-align: center; }
+
 footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
 footer a { color: var(--text2); }
@@ -134,7 +152,7 @@ footer .grow { flex: 1; }
   .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 28px; }
   .hero h1 { font-size: 32px; }
   .friends { grid-template-columns: repeat(3, 1fr); }
-  .features, .split { grid-template-columns: 1fr; }
+  .features, .split, .create-cards { grid-template-columns: 1fr; }
   .app { grid-template-columns: 1fr; }
   .apps.more { grid-template-columns: 1fr; }
 }
