@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캐릭터 나눔 · Screen Pet</title>
+<meta name="title-ko" content="캐릭터 나눔 · Screen Pet">
+<meta name="title-en" content="Shared characters · Screen Pet">
+<meta name="description" content="Screen Pet 사용자들이 만든 캐릭터를 나누는 게시판. Characters made and shared by Screen Pet users.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
+<script src="../assets/board.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/icon.png" alt="">Screen Pet</a>
+    <nav class="links">
+      <a href="../#friends"><span lang="ko">친구들</span><span lang="en">Friends</span></a>
+      <a href="../make/"><span lang="ko">캐릭터 만들기</span><span lang="en">Make a character</span></a>
+      <a href="../share/" aria-current="page"><span lang="ko">캐릭터 나눔</span><span lang="en">Shared characters</span></a>
+      <a href="../apps/"><span lang="ko">다른 앱</span><span lang="en">More apps</span></a>
+    </nav>
+    <select class="lang" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="es">Español</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="pt-BR">Português (Brasil)</option></select>
+  </div>
+</header>
+<main class="wrap doc">
+  <h1 lang="ko">캐릭터 나눔</h1>
+  <h1 lang="en">Shared characters</h1>
+  <p lang="ko">Screen Pet 사용자들이 직접 만든 캐릭터예요. 받은 ZIP을 앱의 캐릭터 고르기 창에 끌어다 놓으면 친구가 찾아와요.</p>
+  <p lang="en">Characters made by Screen Pet users. Drag a downloaded ZIP onto the character picker in the app and a new friend arrives.</p>
+  <div class="actions-row">
+    <a class="btn primary" href="https://github.com/Namer-kimhyojin/screen-pet/issues/new?template=character.yml"><span lang="ko">내 캐릭터 올리기</span><span lang="en">Share my character</span></a>
+    <a class="btn quiet" href="../make/"><span lang="ko">캐릭터 만드는 법</span><span lang="en">How to make one</span></a>
+  </div>
+  <p class="terms" lang="ko">올리려면 GitHub 계정이 필요해요. 받는 건 계정 없이 할 수 있어요.</p>
+  <p class="terms" lang="en">Posting needs a GitHub account. Downloading does not.</p>
+  <div class="board" id="board"></div>
+  <p class="board-state" data-state="loading" role="status" hidden><span lang="ko">캐릭터를 불러오는 중이에요.</span><span lang="en">Loading characters.</span></p>
+  <p class="board-state" data-state="empty" role="status" hidden><span lang="ko">아직 올라온 캐릭터가 없어요. 첫 친구를 올려 주세요.</span><span lang="en">No characters yet. Be the first to share one.</span></p>
+  <p class="board-state" data-state="error" role="status" hidden><span lang="ko">지금은 목록을 불러오지 못했어요.</span><span lang="en">The list could not be loaded right now.</span> <a href="https://github.com/Namer-kimhyojin/screen-pet/issues?q=label%3Agallery"><span lang="ko">GitHub에서 보기</span><span lang="en">See it on GitHub</span></a></p>
+  <noscript><p><a href="https://github.com/Namer-kimhyojin/screen-pet/issues?q=label%3Agallery">GitHub</a></p></noscript>
+  <h2 lang="ko">올리기 전에</h2>
+  <h2 lang="en">Before you post</h2>
+  <ul lang="ko">
+    <li>직접 만든 캐릭터만 올려 주세요. 다른 작품의 캐릭터나 로고는 안 돼요.</li>
+    <li>올린 캐릭터는 누구나 받아서 쓸 수 있어요.</li>
+    <li>운영자가 확인한 글만 이 쪽에 나와요. 확인 전에도 글은 GitHub에서 공개로 보여요.</li>
+    <li>ZIP 하나는 25MB, 그림 하나는 10MB까지 올릴 수 있어요.</li>
+  </ul>
+  <ul lang="en">
+    <li>Share only characters you made. No characters or logos from other works.</li>
+    <li>Anyone can download and use what you share.</li>
+    <li>Only posts we have checked appear on this page. Before that, a post is still public on GitHub.</li>
+    <li>A ZIP can be up to 25 MB and a picture up to 10 MB.</li>
+  </ul>
+  <p lang="ko">문제가 있는 캐릭터를 보면 그 글에 댓글을 남기거나 <a href="https://github.com/Namer-kimhyojin/screen-pet/issues/new">문의 글</a>로 알려 주세요.</p>
+  <p lang="en">If a character should not be here, comment on its post or <a href="https://github.com/Namer-kimhyojin/screen-pet/issues/new">open an issue</a>.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <span class="grow">© 2026 Kim Hyojin</span>
+    <a href="../privacy/"><span lang="ko">개인정보 처리방침</span><span lang="en">Privacy policy</span></a>
+    <a href="../licenses/"><span lang="ko">오픈소스 고지</span><span lang="en">Open-source notices</span></a>
+    <a href="https://github.com/Namer-kimhyojin/screen-pet/issues"><span lang="ko">문의</span><span lang="en">Support</span></a>
+  </div>
+</footer>
+</body>
+</html>

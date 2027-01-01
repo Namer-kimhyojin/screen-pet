@@ -1,0 +1,48 @@
+# assets/board.js reads the answers by the Korean half of each label; change both together.
+name: 캐릭터 나눔 / Share a character
+description: 직접 만든 Screen Pet 캐릭터를 올려요 / Share a Screen Pet character you made
+title: "[캐릭터] "
+labels: ["character"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        운영자가 확인하면 홈페이지의 [캐릭터 나눔](https://namer-kimhyojin.github.io/screen-pet/share/)에 나와요. 이 글은 올리는 즉시 누구나 볼 수 있어요.
+        Once checked, your character appears on the [website](https://namer-kimhyojin.github.io/screen-pet/share/). This post is public as soon as you submit it.
+  - type: input
+    id: name
+    attributes:
+      label: 캐릭터 이름 / Name
+      placeholder: 고래밥 / Whale
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: 소개 / About
+      description: 한두 문장 (200자까지 보여요) / One or two sentences (200 characters are shown)
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: 그림 / Picture
+      description: 서 있는 모습 한 장을 끌어다 놓으세요 (PNG, GIF) / Drop one standing picture here (PNG, GIF)
+    validations:
+      required: true
+  - type: textarea
+    id: zip
+    attributes:
+      label: 캐릭터 ZIP / Character ZIP
+      description: 앱에 넣는 ZIP을 끌어다 놓으세요 (25MB까지) / Drop the ZIP you add to the app here (up to 25 MB)
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 확인 / Please confirm
+      options:
+        - label: 직접 만든 캐릭터이고, 다른 작품의 캐릭터나 로고가 들어 있지 않아요. / I made this, and it has no characters or logos from other works.
+          required: true
+        - label: 누구나 받아서 Screen Pet에서 쓸 수 있게 공개해요. / Anyone may download it and use it in Screen Pet.
+          required: true
